@@ -21,6 +21,26 @@ html, body {
     background-color: white;
 }
 
+#gradient-left { 
+    width: 27%;   
+    height: 100%;
+    position: absolute;
+    background-color: red;
+    left: 9%;
+    z-index: 99;
+    background: linear-gradient(to right, white, white, transparent);
+}
+
+#gradient-right {
+    width: 27%;   
+    height: 100%;
+    position: absolute;
+    background-color: purple;
+    right: 12%;
+    z-index: 99;
+    background: linear-gradient(to left, white, white, transparent);
+}
+
 #img-slider {
     width: 100%;
     height: 100%;
